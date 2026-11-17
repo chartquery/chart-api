@@ -124,7 +124,7 @@ Describe a chart in plain English via GET and get a rendered image back. Powered
 | `height` | query | number | — | Image height in pixels (50–4000). Default: 600. |
 | `background` | query | string | — | Background color as a hex value. Default: #ffffff. |
 | `device_pixel_ratio` | query | number | — | Device pixel ratio for the rendered image. Default: 1. |
-| `share` | query | boolean (`false`, `true`) | — | Set share=true to persist the config and receive JSON instead of an image: { id, render_url, view_url, embed_url, expires_in }. Free plan: 3-day expiry with watermark. Paid plan: 6-month expiry, no branding. |
+| `share` | query | boolean | — | Set share=true to persist the config and receive JSON instead of an image: { id, render_url, view_url, embed_url, expires_in }. Free plan: 3-day expiry with watermark. Paid plan: 6-month expiry, no branding. |
 
 ### Python example
 
